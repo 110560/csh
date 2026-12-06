@@ -157,6 +157,3 @@ echo "查看 FORWARD 规则:"
 echo "iptables -L FORWARD -n -v"
 echo "======================================"
 EOF
-
-chmod +x /root/port-forward.sh
-bash /root/port-forward.sh
